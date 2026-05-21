@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="sq" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mobileri Priska | Specialistë të Mobilimit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#dadada",
+                      "surface-tint": "#b52619",
+                      "tertiary-fixed-dim": "#c8c6c6",
+                      "outline": "#8e706b",
+                      "surface-bright": "#f9f9f9",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed-variant": "#920703",
+                      "inverse-primary": "#ffb4a8",
+                      "on-primary-container": "#ff907f",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdad4",
+                      "surface": "#f9f9f9",
+                      "on-error": "#ffffff",
+                      "background": "#f9f9f9",
+                      "tertiary": "#2c2c2c",
+                      "inverse-on-surface": "#f1f1f1",
+                      "secondary": "#5f5e5e",
+                      "on-tertiary-container": "#b0aeae",
+                      "inverse-surface": "#2f3131",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed": "#e5e2e1",
+                      "on-surface-variant": "#5a403c",
+                      "primary-container": "#8b0000",
+                      "tertiary-fixed": "#e4e2e2",
+                      "on-tertiary-fixed": "#1b1c1c",
+                      "tertiary-container": "#424242",
+                      "secondary-container": "#e2dfde",
+                      "on-secondary-container": "#636262",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "on-secondary-fixed-variant": "#474746",
+                      "on-background": "#1a1c1c",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "surface-container-low": "#f3f3f3",
+                      "on-surface": "#1a1c1c",
+                      "on-primary-fixed": "#410000",
+                      "surface-container": "#eeeeee",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "surface-variant": "#e2e2e2",
+                      "outline-variant": "#e3beb8",
+                      "primary": "#610000",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e8e8e8",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "margin-desktop": "40px",
+                      "margin-mobile": "16px",
+                      "base": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "label-sm": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        @media (prefers-reduced-motion: no-preference) {
+            .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+            .reveal.active { opacity: 1; transform: translateY(0); }
+            .scale-reveal { opacity: 0; transform: scale(0.95); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+            .scale-reveal.active { opacity: 1; transform: scale(1); }
+        }
+        
+        .nav-scrolled { @apply bg-surface/95 dark:bg-surface-container/95 py-2 shadow-lg backdrop-blur-lg; }
+        
+        .particle-container { pointer-events: none; }
+        .particle {
+            position: absolute;
+            background: #fff;
+            border-radius: 50%;
+            opacity: 0.15;
+            animation: drift var(--duration) linear infinite;
+        }
+        @keyframes drift {
+            from { transform: translateY(0) rotate(0deg); }
+            to { transform: translateY(-100px) rotate(360deg); }
+        }
+
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+
+        .slideshow-container { position: relative; overflow: hidden; }
+        .slideshow-inner { display: flex; transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
+        .slide { min-width: 100%; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-white overflow-x-hidden">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 transition-all duration-500 py-4" id="main-nav">
+<div class="flex justify-between items-center px-margin-desktop py-2 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="Mobileri Priska Logo" class="h-12 w-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsN2q_CIz84pYIc0prxCv63YEG84FHG6n1hM8ZDb2YgIIwziezLxvihqCbe8xsi6iAyTY4qBzMmkMBIQt7v2dSJ1SMVz-tGKxdlbTyBqlnY_NEQg2hIUUT84IvZZPYf5HhMLT-xpeS86F7xEUW67MsG4S2ViXiBVn3BRJhsR6ke6QcE2v4whSYDYw0D56QH-fnNo8BCw9gFNjwfAKquZdG4B4izKwuBxo9b54VUL0L6cpAdCqnumI_7Tx7kM65MSWEV2k8bQU0miqr"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Mobileri Priska</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">Koleksionet</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#punimet">Punimet tona</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#rreth-nesh">Rreth nesh</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#kontakt">Kontakt</a>
+</div>
+<button class="bg-primary text-white px-6 py-2 rounded-lg font-bold hover:bg-primary-container transition-all duration-300 active:scale-95 hover:scale-105 shadow-sm hover:shadow-md">
+            Na Kontaktoni
+        </button>
+</div>
+</nav>
+<main class="pt-0">
+<!-- Hero Section -->
+<section class="relative h-[100vh] min-h-[600px] flex items-center overflow-hidden bg-tertiary">
+<!-- Particle Effect Container -->
+<div class="particle-container absolute inset-0 z-10 opacity-30" id="hero-particles"></div>
+<div class="absolute inset-0 z-0">
+<img alt="Mobileri Priska Hero" class="w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8k59-TchWPBZxLPjdQLWWaJ11J-xb3UaeRFreGa93Sy6cLKll8M9WlGKIJmFA0b8EXJcfpmWB-tImfn-eE9zlqAoCJYeHNP2DqlvGXEjfSNezDJ6lkIrklLt6aCZ9LLTKnjri5uIH9oagTuvWmubOKxUTT6X8Sciq0t1H_K8VqifKD-AT_SCIUg0myFYSaGIHQ6VTsHrXTB-eFPh-Zx0s0k91HCjtXItPEbnH4YWt2xrbkEgtQPQjb_UDP1eknyHPGIzBmpxY3tR4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-tertiary via-tertiary/60 to-transparent"></div>
+</div>
+<div class="relative z-20 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl reveal">
+<h1 class="font-display-lg text-display-lg text-white mb-6 md:text-display-lg text-display-lg-mobile leading-tight">
+                    Artizanalja që transformon <span class="text-surface-tint">shtëpinë tuaj</span>.
+                </h1>
+<p class="font-body-lg text-body-lg text-tertiary-fixed-dim mb-8 opacity-90">
+                    Zbuloni elegancën e mobiljeve të punuara me dorë, ku çdo detaj tregon një histori mjeshtërie dhe pasioni për dizajnin shqiptar.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold hover:bg-primary-container transition-all duration-300 flex items-center gap-2 group hover:scale-105 active:scale-95 shadow-lg">
+                        Shiko Koleksionet
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-tertiary transition-all duration-300 hover:scale-105 active:scale-95">
+                        Personalizo Porosinë
+                    </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+<span class="material-symbols-outlined text-white opacity-50">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Rreth Nesh Section -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto" id="rreth-nesh">
+<div class="max-w-4xl mx-auto text-center reveal">
+<span class="text-surface-tint font-bold tracking-widest uppercase text-sm mb-6 block">HISTORIA JONË</span>
+<h2 class="font-display-lg text-4xl md:text-6xl lg:text-7xl mb-12 text-on-surface leading-tight">Traditë në çdo fibër druri</h2>
+<div class="space-y-8">
+<p class="text-xl md:text-2xl lg:text-3xl font-body-md text-secondary leading-relaxed">
+                    Mobileri Priska ka nisur rrugëtimin e saj si një punishte e vogël familjare, e udhëhequr nga dëshira për të sjellë cilësinë maksimale në tregun shqiptar. Sot, ne jemi sinonim i qëndrueshmërisë dhe dizajnit modern.
+                </p>
+<p class="text-xl md:text-2xl lg:text-3xl font-body-md text-secondary leading-relaxed">
+                    Përdorim vetëm materialet më të mira dhe teknologjinë më të fundit për të garantuar që çdo mobilje jo vetëm të duket bukur, por të zgjasë për breza të tërë.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-12 border-t border-outline-variant/30 mt-16 pt-16 max-w-2xl mx-auto">
+<div class="reveal" style="transition-delay: 100ms;">
+<p class="text-5xl md:text-6xl font-bold text-primary">15+</p>
+<p class="text-lg text-secondary font-medium mt-2">Vite Eksperiencë</p>
+</div>
+<div class="reveal" style="transition-delay: 200ms;">
+<p class="text-5xl md:text-6xl font-bold text-primary">2.5k</p>
+<p class="text-lg text-secondary font-medium mt-2">Projekte të Përfunduara</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Appliances Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="reveal" style="transition-delay: 100ms;">
+<span class="text-surface-tint font-bold tracking-widest uppercase text-sm mb-4 block">ZGJIDHJE TË PLOTA</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-on-surface leading-tight">Kompletim me Elektroshtëpiake</h2>
+<p class="text-body-lg text-secondary leading-relaxed mb-8">
+            Mobileri Priska ofron zgjidhje të plota për shtëpinë tuaj, duke përfshirë elektroshtëpiaket më cilësore me çmime konkurruese dhe garanci të plotë. Ne kujdesemi që çdo pajisje të integrohet perfekt me dizajnin e mobiljeve tuaja.
+        </p>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-primary-container transition-all">Shiko Modelet</button>
+<button class="border-2 border-primary text-primary px-6 py-3 rounded-lg font-bold hover:bg-primary hover:text-white transition-all">Konsultë Falas</button>
+</div>
+</div>
+<div class="relative reveal scale-reveal" style="transition-delay: 300ms;">
+<div class="slideshow-container rounded-2xl shadow-2xl aspect-[16/10]">
+<div class="slideshow-inner h-full" id="appliances-slideshow">
+<div class="slide h-full">
+<img alt="Modern built-in kitchen appliances" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVJ5FHzdBskesR0EM6ysNFlq_l7k9S8q58coXCY8HYtIBQl6dEtUf-OO-YRqWhQQMKwRVib9KwcRRVrwAJH0MofSGjk9Jftv7pT-aL30dbjKjaOw2q89ZlGRO0tFsbL5opPSGdJ6pq6Fv8uuz4VaG4Hmo0xhiOsRA0KtPG95Jw6bbnP6PZlCqH6397cLa0yULu_7X1oOf9DdT2bV6F6WoqhJv1Oa2bXNiHFBXYpzW7L00VUjwDdYofzuUD4V5z4uCQmTISUe4ZXSb4"/>
+</div>
+<div class="slide h-full">
+<img alt="Sleek refrigerator integration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZIvB_7i5PTgwQhL8nyuODLOzS53iZVRAR6upredWWEQMkx0MlwGum7oq1-vs8hM2Zz0HC2rTr_1NpHkElrnLOIu-iLpJxDO8wzqvAiwr5ML3GVqKObFYNFwFZv7Zq74udGQVhEu9etzcuFEMiMlM9DEQbcL97SG1n9dpxZQOnr8wBP9L7XG5qp45DA_MzyEBjExLeCwOlrSfsym5jm9N1rwgznr9lKOurr4wb5MZIVZQpluglsO8S6xxWQMQsF7wbXvYZlqScbD_u"/>
+</div>
+<div class="slide h-full">
+<img alt="Modern kitchen island with induction" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKqmzvVWN6l-mF3CvfivgWcH1CjGdyqeRZXSTPevDIErRvprLwkSzII68xinqhZBPkulq_63wx9F_ZiS6L4MCSH4kHPDqV9JwmNNZs4932DaUKxrd2duGSGefa3t5bPex4kfnM25hM9DVqrJ3oWkEHRj_Ahw5dTGbom8A9hazu7eEdlKbD9eSrgC15T0-zC9xuBNMfsygNzCcFuZjSlxPil36lRjFxiJLDgh5TQyu3nrS92oh0dym-w5e867ZNSLTaEW1LNcSCF5A0"/>
+</div>
+</div>
+<!-- Nav Buttons -->
+<button class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow-lg transition-all z-10" onclick="prevSlide()">
+<span class="material-symbols-outlined text-primary">chevron_left</span>
+</button>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow-lg transition-all z-10" onclick="nextSlide()">
+<span class="material-symbols-outlined text-primary">chevron_right</span>
+</button>
+<!-- Indicator -->
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 z-10">
+<div class="slide-dot w-8 h-1.5 rounded-full bg-primary transition-all duration-300"></div>
+<div class="slide-dot w-3 h-1.5 rounded-full bg-white/50 transition-all duration-300"></div>
+<div class="slide-dot w-3 h-1.5 rounded-full bg-white/50 transition-all duration-300"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Export Section -->
+<section class="py-24 bg-white">
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="reveal order-2 lg:order-1" style="transition-delay: 200ms;">
+<div class="rounded-2xl overflow-hidden shadow-2xl relative group">
+<img alt="International Logistics Hub" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ5zEzGC6lfyF4NcSXcxhXIJemLuxdlSF9z7zcakOIj6xllFKBJeJi6k-r9a9DirdsSW2sZ0BSDV4xg9PhgFYVtGIyxZxdHkYQkjbC6VVUnksFIaRS2Ouo0Xk3lErBh2RNnyHU4QfEPoUkCUWTPn1w2sH6ddGXaDr2xZosofe19BL-T2Zxd3BllV9uimUXAya8NAPN7g8UG7J_1XAw2RXX1O3_rWfChVTxY8BigiuY35qskF-e2D19jfjVdYc_R2gkN5AfJqRreOxC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+<div class="reveal order-1 lg:order-2" style="transition-delay: 100ms;">
+<span class="text-surface-tint font-bold tracking-widest uppercase text-sm mb-4 block">MBRENDA DHE JASHTË VENDIT</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8 text-on-surface leading-tight">Prodhimi dhe Eksporti Ndërkombëtar</h2>
+<p class="text-body-lg text-secondary leading-relaxed mb-6">
+            Mobileri Priska është e specializuar në prodhimin dhe eksportin e mobiljeve moderne me standard të lartë cilësie për tregun ndërkombëtar. Me fokus në përpunim profesional, dizajn bashkëkohor dhe materiale premium, ne ofrojmë zgjidhje të besueshme për partnerë, kompani dhe distributorë në vende të ndryshme të Evropës. Angazhimi ynë është të sjellim mobilje funksionale dhe elegante që përfaqësojnë cilësi, korrektësi dhe standard eksporti.
+        </p>
+<div class="flex items-center gap-4 text-primary font-bold">
+<span class="material-symbols-outlined">global</span>
+<span>Standarde Evropiane të Cilësisë</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Punimet Tona - Showcase Gallery -->
+<section class="py-24 bg-surface-container-low" id="punimet">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+<div class="max-w-xl">
+<h2 class="font-display-lg text-headline-md md:text-display-lg mb-4">Galeria e Punimeve</h2>
+<p class="text-secondary font-body-md">Një përzgjedhje e projekteve tona më të fundit, nga rezidencat private te ambientet komerciale.</p>
+</div>
+<div class="mt-8 md:mt-0 flex gap-2">
+<button class="p-3 border border-outline hover:bg-primary hover:text-white transition-all rounded-full hover:scale-110 active:scale-95"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-3 border border-outline hover:bg-primary hover:text-white transition-all rounded-full hover:scale-110 active:scale-95"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group cursor-pointer overflow-hidden rounded-lg bg-white shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 reveal" style="transition-delay: 100ms;">
+<div class="relative overflow-hidden h-[450px] md:h-96">
+<img alt="Dining Room Set" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcWuH9E8xqIF7etr-F6uRiGtwo2w_AwJPcl_ULEHi0TfVMe_hVVIMEQSWp7EZ4x6vc6tYPCDaULAyXgZ5GVQ5QRcNKSzBBrBgYd5MBcMypEYzexm-jpE4K9wkob6IoxNrB3hnkP0-HI-k7AwntCnh8lJfyP9kOZ5-Y5kpl974ZguXRRVJ0BA5AioXr_Iwwn4x_SuEaNdtG_DzQiABK1h6o7Fwy81tk6axrS5Llgpk2cOOIxTSr5X9VBS028NGl83E75ur_TVFRoKix"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-xl mb-1 group-hover:text-primary transition-colors">Minibar Modern</h3>
+<p class="text-surface-tint font-bold">Punim me Arra</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer overflow-hidden rounded-lg bg-white shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 reveal" style="transition-delay: 200ms;">
+<div class="relative overflow-hidden h-[450px] md:h-96">
+<img alt="Modern Office" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz13CF0NuJV4xaA_oGfWttleWRTwX0QuuIUAWTnnTYevRCvJSsCnvf4SDs52P4oKLK8yeIzXSDERoQ7T0S-O_vVSqHrJqj7WAqPn9yEklMYFEiLQCLWHXx-pPgBuztVxveOLeG-if5M_Ji2YUL6RSKa-wcjgefkDuuQrCteBXUZBCSfe_ZsraDgiZKxgzXp-gY9IvvsaKm7xyNE1DMaHOv1Xg1tRIKg_tNQ_vkvOzrq-JUYkBjJwZ6xw-Vet_9PZUKm4C9Bc-nET-_"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-xl mb-1 group-hover:text-primary transition-colors">Dhome gjumi</h3>
+<p class="text-surface-tint font-bold">Stili Minimalist</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer overflow-hidden rounded-lg bg-white shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 reveal" style="transition-delay: 300ms;">
+<div class="relative overflow-hidden h-[450px] md:h-96">
+<img alt="Bespoke Shelving" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeeIG4S6RcLIrW1p5Bp9P_Wvv2trNlgl_4MCydzK-UOQVqh1t7tYgbhxLNEpEHRjztxGx31NwsX5zRjoor3y-wZNxDaSkttFl8Fd1sQERZwDleaW0L40OhtHC7udnUbbTewFmoJavr09RtaI16ykOnco_rFd_E9R0KyXKo_102guj8hoY-jZXy8eeSr6quQffjC1cp75kAlxUtmkhOfu2T8pTi236kstYJITpSCpdilnVCRedXq2CHyDt-54VDi_jp9NH2JfDDLjTq"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-xl mb-1 group-hover:text-primary transition-colors">Kuzhine me Ishull Gatimi</h3>
+<p class="text-surface-tint font-bold">Personalizuar</p>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center reveal">
+<button class="group relative overflow-hidden inline-flex items-center gap-2 border-b-2 border-primary text-primary font-bold py-2 transition-all">
+<span class="">Shih të gjitha punimet tona</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Kontakt Section -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto" id="kontakt">
+<div class="bg-tertiary rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 shadow-2xl scale-reveal">
+<div class="p-12 text-white bg-tertiary relative overflow-hidden">
+<!-- Inner particles for contact side -->
+<div class="particle-container absolute inset-0 opacity-10" id="contact-particles"></div>
+<h2 class="font-display-lg text-headline-md md:text-display-lg mb-8 relative z-10">Na vizitoni ose na shkruani</h2>
+<p class="text-tertiary-fixed-dim mb-12 font-body-lg relative z-10">
+                    Jemi gati për t'i dhënë jetë projektit tuaj të ardhshëm. Na kontaktoni për një konsultë falas.
+                </p>
+<div class="space-y-6 relative z-10">
+<div class="flex items-start gap-4 hover:translate-x-2 transition-transform cursor-default">
+<span class="material-symbols-outlined text-surface-tint">location_on</span>
+<div>
+<h4 class="font-bold text-lg">Adresa</h4>
+<p class="text-tertiary-fixed-dim">Autostrada Tiranë-Durrës, Km 7, Shqipëri</p>
+</div>
+</div>
+<div class="flex items-start gap-4 hover:translate-x-2 transition-transform cursor-default">
+<span class="material-symbols-outlined text-surface-tint">call</span>
+<div>
+<h4 class="font-bold text-lg">Telefoni</h4>
+<p class="text-tertiary-fixed-dim">+355 69 XX XX XXX</p>
+</div>
+</div>
+<div class="flex items-start gap-4 hover:translate-x-2 transition-transform cursor-default">
+<span class="material-symbols-outlined text-surface-tint">mail</span>
+<div>
+<h4 class="font-bold text-lg">Email</h4>
+<p class="text-tertiary-fixed-dim">info@mobileripriska.al</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-4 relative z-10">
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+</div>
+</div>
+<div class="bg-white p-12">
+<form class="space-y-6">
+<div class="reveal" style="transition-delay: 100ms;">
+<label class="block text-sm font-bold text-on-surface mb-2 uppercase tracking-wide">Emri Mbiemri</label>
+<input class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all p-3 focus:bg-white" placeholder="Filan Fisteku" type="text"/>
+</div>
+<div class="reveal" style="transition-delay: 200ms;">
+<label class="block text-sm font-bold text-on-surface mb-2 uppercase tracking-wide">Email</label>
+<input class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all p-3 focus:bg-white" placeholder="email@shembull.com" type="email"/>
+</div>
+<div class="reveal" style="transition-delay: 300ms;">
+<label class="block text-sm font-bold text-on-surface mb-2 uppercase tracking-wide">Mesazhi</label>
+<textarea class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all p-3 focus:bg-white" placeholder="Si mund t'ju ndihmojmë?" rows="4"></textarea>
+</div>
+<button class="reveal w-full bg-primary text-white py-4 rounded-lg font-bold hover:bg-primary-container transition-all active:scale-95 hover:scale-[1.02] shadow-lg" style="transition-delay: 400ms;" type="submit">
+                        Dërgo Mesazhin
+                    </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-tertiary border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div class="space-y-4">
+<span class="font-headline-md text-headline-md font-bold text-on-tertiary">Mobileri Priska</span>
+<p class="text-tertiary-fixed-dim text-body-md max-w-xs mx-auto md:mx-0 opacity-80">Zgjidhja juaj për mobilim modern dhe cilësor në Shqipëri që prej 15 vitesh.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-white font-bold mb-2">Linqe të Shpejta</h4>
+<a class="text-tertiary-fixed-dim hover:text-white hover:underline decoration-surface-tint underline-offset-4 transition-all duration-300 font-body-md" href="#">Politika e Privatësisë</a>
+<a class="text-tertiary-fixed-dim hover:text-white hover:underline decoration-surface-tint underline-offset-4 transition-all duration-300 font-body-md" href="#">Kushtet e Përdorimit</a>
+<a class="text-tertiary-fixed-dim hover:text-white hover:underline decoration-surface-tint underline-offset-4 transition-all duration-300 font-body-md" href="#">Partnerët</a>
+<a class="text-tertiary-fixed-dim hover:text-white hover:underline decoration-surface-tint underline-offset-4 transition-all duration-300 font-body-md" href="#">Lokacioni</a>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-bold">Na Ndiqni</h4>
+<div class="flex justify-center md:justify-start gap-4">
+<span class="material-symbols-outlined text-white hover:text-surface-tint cursor-pointer transition-all hover:scale-125 duration-300">social_leaderboard</span>
+<span class="material-symbols-outlined text-white hover:text-surface-tint cursor-pointer transition-all hover:scale-125 duration-300">photo_camera</span>
+<span class="material-symbols-outlined text-white hover:text-surface-tint cursor-pointer transition-all hover:scale-125 duration-300">video_library</span>
+</div>
+<p class="text-tertiary-fixed-dim text-sm mt-8 opacity-60">© 2024 Mobileri Priska. Të gjitha të drejtat të rezervuara.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Particle Effect Initialization
+    function createParticles(containerId, count) {
+        const container = document.getElementById(containerId);
+        if (!container) return;
+        
+        for (let i = 0; i < count; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            const size = Math.random() * 3 + 1 + 'px';
+            particle.style.width = size;
+            particle.style.height = size;
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            particle.style.setProperty('--duration', Math.random() * 3 + 2 + 's');
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(particle);
+        }
+    }
+
+    // Slideshow Logic
+    let currentSlide = 0;
+    const slideshowInner = document.getElementById('appliances-slideshow');
+    const totalSlides = 3;
+    const dots = document.querySelectorAll('.slide-dot');
+
+    function updateSlideshow() {
+        if (!slideshowInner) return;
+        slideshowInner.style.transform = `translateX(-${currentSlide * 100}%)`;
+        dots.forEach((dot, index) => {
+            if (index === currentSlide) {
+                dot.classList.remove('bg-white/50', 'w-3');
+                dot.classList.add('bg-primary', 'w-8');
+            } else {
+                dot.classList.remove('bg-primary', 'w-8');
+                dot.classList.add('bg-white/50', 'w-3');
+            }
+        });
+    }
+
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateSlideshow();
+    }
+
+    function prevSlide() {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        updateSlideshow();
+    }
+
+    // Auto Transition
+    setInterval(nextSlide, 5000);
+
+    // Scroll Observer for Reveal Animations
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    // Nav Background Transition
+    function handleNavScroll() {
+        const nav = document.getElementById('main-nav');
+        if (window.scrollY > 50) {
+            nav.classList.add('nav-scrolled');
+        } else {
+            nav.classList.remove('nav-scrolled');
+        }
+    }
+
+    // Initialize everything
+    document.addEventListener('DOMContentLoaded', () => {
+        // Particles
+        createParticles('hero-particles', 40);
+        createParticles('contact-particles', 20);
+
+        // Observers
+        document.querySelectorAll('.reveal, .scale-reveal').forEach(el => observer.observe(el));
+
+        // Scroll listener
+        window.addEventListener('scroll', handleNavScroll);
+        handleNavScroll();
+
+        // Check for reduced motion preference
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReducedMotion) {
+            document.querySelectorAll('.reveal, .scale-reveal').forEach(el => {
+                el.classList.add('active');
+                el.style.transition = 'none';
+            });
+        }
+    });
+
+    // Smooth Scroll for local anchors
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            e.preventDefault();
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                const navHeight = 80;
+                const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body></html>
